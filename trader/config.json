@@ -21,5 +21,37 @@
   "allow_margin": false,
   "allow_short": false,
   "pdt_guard": false,
-  "sec_user_agent": "Your Name you@example.com"
+  "sec_user_agent": "Your Name you@example.com",
+  "forex_mt5": {
+    "_note": "Rules for forex/CFDs on Axi MT5. Times are New York time. The stock rules above stay for Alpaca.",
+    "broker": "axi_mt5",
+    "paper": true,
+    "symbols": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY",
+      "AUDUSD",
+      "USDCAD",
+      "USDCHF",
+      "XAUUSD"
+    ],
+    "allow_short": true,
+    "max_loss_per_trade_usd": 5,
+    "max_daily_loss_usd": 15,
+    "max_trades_per_day": 3,
+    "min_reward_risk": 1.0,
+    "require_stop": true,
+    "require_take_profit": true,
+    "min_lots": 0.01,
+    "max_lots": 0.05,
+    "max_spread_pips": 2.0,
+    "no_entries_before": "03:00",
+    "no_entries_after": "12:00",
+    "flat_by": "16:45",
+    "no_trading_weekdays": [
+      "Saturday",
+      "Sunday"
+    ],
+    "news_blackout_minutes": 15
+  }
 }

@@ -6,7 +6,7 @@
   "min_order_usd": 5,
   "max_loss_per_trade_usd": 5,
   "max_daily_loss_usd": 15,
-  "max_trades_per_day": 3,
+  "max_trades_per_day": 5,
   "max_orders_per_day": 10,
   "min_reward_risk": 1.0,
   "require_stop": true,

@@ -1,0 +1,14 @@
+{
+  "max_loss_per_trade_usd": 5,
+  "max_daily_loss_usd": 15,
+  "max_trades_per_day": 5,
+  "min_reward_risk": 1.0,
+  "require_stop": true,
+  "max_lots": 1.0,
+  "max_spread_pct_of_stop": 20,
+  "no_entries_after_friday": "15:00",
+  "day_starts": "17:00",
+  "blocked": [],
+  "allow_live": false,
+  "account_currency": "USD"
+}

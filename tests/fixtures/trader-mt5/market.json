@@ -1,0 +1,1 @@
+[{"symbol":"EURUSD","currencyBase":"EUR","currencyProfit":"USD","tradeMode":"full","execMode":"market","contractSize":100000,"digits":5,"stopsLevel":1,"freezeLevel":0,"volumeMinLots":0.01,"volumeMaxLots":100,"volumeStepLots":0.01,"tradeSessionOpen":true}]

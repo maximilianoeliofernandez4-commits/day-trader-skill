@@ -1,0 +1,37 @@
+{
+  "_note": "Seguimiento de 2 semanas: señal MQL5 vs la demo MT5 de Axi. Una fila por día hábil, tomada después del cierre (22:00 UTC).",
+  "signal": {
+    "name": "Gold Reaper New V2 2",
+    "url": "https://www.mql5.com/en/signals/2265877",
+    "price_usd_month": 35
+  },
+  "demo": {
+    "broker": "Axi MT5",
+    "login": "10079154",
+    "type": "demo"
+  },
+  "start": "2026-12-05",
+  "end": "2026-12-18",
+  "snapshots": [
+    {
+      "date": "2026-12-05",
+      "signal": {
+        "growth_pct": 337.86,
+        "equity": 6613.52,
+        "balance": 6613.52,
+        "trades": 956,
+        "profit_trades_pct": 71.86,
+        "dd_rel_balance_pct": 16.89,
+        "dd_rel_equity_pct": 7.18,
+        "subscribers": 53
+      },
+      "demo": {
+        "balance": 49998.59,
+        "equity": 49998.93,
+        "open_positions": 1,
+        "closed_trades_since_start": 3,
+        "net_pnl_since_start": -1.41
+      }
+    }
+  ]
+}

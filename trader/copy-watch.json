@@ -31,7 +31,17 @@
         "open_positions": 1,
         "closed_trades_since_start": 3,
         "net_pnl_since_start": -1.41
+      },
+      "sim_100": {
+        "copy_signal": 100.0,
+        "copy_signal_after_fee": 100.0,
+        "own_trading": 100.0
       }
     }
-  ]
+  ],
+  "simulated_capital_usd": 100,
+  "simulation": {
+    "copy_signal": "100 x (1+growth_today/100) / (1+337.86/100); also shown minus the $35/month subscription prorated (~$1.17/day)",
+    "own_trading": "100 + net P&L in $ of the demo since 2026-12-05 (0.01-lot trades)"
+  }
 }

@@ -66,6 +66,35 @@
         "own_trading": 100.0,
         "own_trading_incl_open": 98.66
       }
+    },
+    {
+      "date": "2026-12-08",
+      "signal": {
+        "growth_pct": 337.86,
+        "equity": 6613.52,
+        "balance": 6613.52,
+        "trades": 956,
+        "profit_trades_pct": 71.86,
+        "dd_rel_balance_pct": 16.89,
+        "dd_rel_equity_pct": 7.18,
+        "subscribers": 51,
+        "note": "No new trades (page: latest trade 4 days ago). No seller notice of strategy change."
+      },
+      "demo": {
+        "balance": 49998.59,
+        "equity": 49996.07,
+        "open_positions": 1,
+        "closed_trades_since_start": 0,
+        "net_pnl_since_start": 0.0,
+        "floating_pnl": -2.52,
+        "note": "Open: GBPUSD sell 0.01 @1.29928, now 1.30177, SL 1.3035"
+      },
+      "sim_100": {
+        "copy_signal": 100.0,
+        "copy_signal_after_fee": 96.5,
+        "own_trading": 100.0,
+        "own_trading_incl_open": 97.48
+      }
     }
   ],
   "simulated_capital_usd": 100,

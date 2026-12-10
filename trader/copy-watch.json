@@ -116,6 +116,27 @@
         "copy_signal_after_fee": 95.92,
         "own_trading": null
       }
+    },
+    {
+      "date": "2026-12-10",
+      "signal": {
+        "growth_pct": 341.44,
+        "equity": 6667.61,
+        "balance": 6667.61,
+        "trades": 963,
+        "profit_trades_pct": 71.96,
+        "dd_rel_balance_pct": 16.89,
+        "dd_rel_equity_pct": 7.18,
+        "subscribers": 52,
+        "note": "1 new trade (winner). Latest trade 3 hours ago. No seller notice of strategy change."
+      },
+      "demo": null,
+      "demo_note": "Not read: the Mt5 connector still needs the user to sign in again.",
+      "sim_100": {
+        "copy_signal": 100.82,
+        "copy_signal_after_fee": 94.99,
+        "own_trading": null
+      }
     }
   ],
   "simulated_capital_usd": 100,

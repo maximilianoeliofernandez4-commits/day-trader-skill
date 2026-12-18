@@ -242,11 +242,41 @@
         "copy_signal_after_fee": 87.76,
         "own_trading": null
       }
+    },
+    {
+      "date": "2026-12-18",
+      "signal": {
+        "growth_pct": 345.55,
+        "equity": 6729.74,
+        "balance": 6729.74,
+        "trades": 970,
+        "profit_trades_pct": 72.16,
+        "dd_rel_balance_pct": 16.89,
+        "dd_rel_equity_pct": 7.18,
+        "subscribers": 54,
+        "note": "No new trades (latest trade 2 days ago). No seller notice of strategy change."
+      },
+      "demo": null,
+      "demo_note": "Not read: the Mt5 connector still needs the user to sign in again.",
+      "sim_100": {
+        "copy_signal": 101.76,
+        "copy_signal_after_fee": 86.59,
+        "own_trading": null
+      }
     }
   ],
   "simulated_capital_usd": 100,
   "simulation": {
     "copy_signal": "100 x (1+growth_today/100) / (1+337.86/100); also shown minus the $35/month subscription prorated (~$1.17/day)",
     "own_trading": "100 + net P&L in $ of the demo since 2026-12-05 (0.01-lot trades)"
+  },
+  "final": {
+    "date": "2026-12-18",
+    "signal_trades": 14,
+    "signal_winners": 13,
+    "copy_signal_100": 101.76,
+    "copy_signal_100_after_fee": 86.59,
+    "own_trading_100": "last read 2026-12-08: 100.00 closed (97.48 incl. open GBPUSD sell); not read since (Mt5 sign-in expired)",
+    "recommendation": "Do not subscribe with $100: the fee (~$35/month, 35% of capital) far exceeds what the signal earned (+1.76% in 2 weeks). It only starts to pay for itself with roughly $600-1000+ of capital, and with $100 the minimum 0.01 lot on gold would break the $5/trade rule."
   }
 }
